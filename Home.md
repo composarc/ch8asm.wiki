@@ -4,7 +4,7 @@
 
 # ch8asm
 
-вА
+# chвАsm
 
 ## Overview
 Simple Assembler for the Chip 8 Instruction set.
