@@ -4,6 +4,8 @@
 
 # ch8asm
 
+вА
+
 ## Overview
 Simple Assembler for the Chip 8 Instruction set.
 It supports varriable assignment for binary literals, hex literals using ``$`` prefixes and labels (syntax ``label:``) for use in jump or call instructions.
